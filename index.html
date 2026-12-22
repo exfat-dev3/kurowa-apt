@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kurowa APT Repository</title>
+<style>
+  body { font-family: sans-serif; margin: 2em auto; max-width: 44em; padding: 0 1em; line-height: 1.7; }
+  pre { background: #f4f4f4; padding: 1em; overflow-x: auto; border-radius: 8px; }
+  code { font-family: monospace; }
+</style>
+</head>
+<body>
+<h1>Kurowa APT Repository</h1>
+<p>Ubuntu / Debian 用の自作アプリ配布リポジトリです。</p>
+<h2>入っているパッケージ</h2>
+<ul>
+  <li><code>wassantask</code> — プロセス監視タスクマネージャー</li>
+  <li><code>xfce-ijikurimasu</code> — Xfce 隠し設定ツール</li>
+</ul>
+<h2>使い方</h2>
+<pre>curl -fsSL https://exfat-dev3.github.io/kurowa-apt/kurowa-archive-keyring.asc \
+  | sudo gpg --dearmor -o /usr/share/keyrings/kurowa-archive-keyring.gpg
+echo "deb [signed-by=/usr/share/keyrings/kurowa-archive-keyring.gpg] https://exfat-dev3.github.io/kurowa-apt stable main" \
+  | sudo tee /etc/apt/sources.list.d/kurowa.list
+sudo apt update
+sudo apt install wassantask xfce-ijikurimasu</pre>
+<p>署名鍵フィンガープリント: <code>B624 0910 7FE2 8AB7 085D 7425 0519 817D 7E59 A802</code></p>
+</body>
+</html>
