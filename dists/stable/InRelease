@@ -1,0 +1,39 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Architectures: amd64 arm64
+Codename: stable
+Components: main
+Date: Tue, 22 Dec 2026 16:03:05 +0000
+Description: Kurowa apps for Ubuntu/Debian
+Label: Kurowa
+Origin: Kurowa
+Suite: stable
+MD5Sum:
+ 187ec89ad2c5855d41eb3cb855b88560             1436 main/binary-amd64/Packages
+ 187ec89ad2c5855d41eb3cb855b88560             1436 main/binary-arm64/Packages
+SHA1:
+ b7169094bad7a27027b509a1b3fe47b0991ad4ba             1436 main/binary-amd64/Packages
+ b7169094bad7a27027b509a1b3fe47b0991ad4ba             1436 main/binary-arm64/Packages
+SHA256:
+ e41c1fd4273aa6397f71c4bd4d9b78f4129adcb513d949fe4872db6f35271ded             1436 main/binary-amd64/Packages
+ e41c1fd4273aa6397f71c4bd4d9b78f4129adcb513d949fe4872db6f35271ded             1436 main/binary-arm64/Packages
+SHA512:
+ fb9b3fb214b4645fc600528f7c08854d507f630aea3516c04242462b7c200f176bff71a09e04579d40e5051133f5847fb867bbf4c12d4be8361601351e2b525f             1436 main/binary-amd64/Packages
+ fb9b3fb214b4645fc600528f7c08854d507f630aea3516c04242462b7c200f176bff71a09e04579d40e5051133f5847fb867bbf4c12d4be8361601351e2b525f             1436 main/binary-arm64/Packages
+-----BEGIN PGP SIGNATURE-----
+
+iQIzBAEBCgAdFiEEtiQJEH/iircIXXQlBRmBfX5ZqAIFAmsqnzkACgkQBRmBfX5Z
+qAIhfxAAqpc6dor//SkJpMX/VIZS9OETubIETE+3p2lue7IJYMQs1kyaqs8TMrcA
+jBnIjCh6b+Eq8PsFKSiYS/uUNf4VA89b9SPrsqYyB6jgAUqiubuUTVKsbfSNQ7Mv
+FkrUfPao97FtOg8euKe3vZyJpGIYXHfCthvrg2fLmj9DmPl68N9XvH6CrS2J4lxF
+7AiOTYMACqP31ZpHKwC5jMzJ+QzTvjtNTdVG5PxjVaXpyrZ093R//uOG2jmRvjyn
+Lt/aCvwBF1d1Fk+AgEwqqFDC/0v0SHMm1+cpp28KmDfAMMyWseU9oDhjMNdFzZl+
+PiXb4ExLmm7D1xBJzCm7El1abOjv9G+DVYxIDzTj3eXv+EJePxCTJPsMRvA7beBA
+5C3uhQJpYtOL4ia90YycU53O17pzS8UHmEImNVZKGOsI4rR7f/fvcjppztAZ+dAO
+lsnN5ea7SL6/zJgbJg+4tQXdiO1JuncpDHjqrH9GWAQpLgXpe2WMfFgymUsacMWn
+jdFAAGd5Tu37Gt1zF9HlRyoDMI1zFkaPryz50HXyGfiHuneyGieCkZLkcdFLg14x
+izv+F9eqHAbY91Y00D19PmBYBorxyy/Cz5GEqZBL2eygHHNiBwnQBy+sUYWCznKR
+sQB607Xhv+SB0xZMouVoLlYkvtcFSDnO6+xEaH1owRVELgFoQ3k=
+=eQXY
+-----END PGP SIGNATURE-----

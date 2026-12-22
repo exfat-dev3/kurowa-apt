@@ -1,0 +1,20 @@
+Architectures: amd64 arm64
+Codename: stable
+Components: main
+Date: Tue, 22 Dec 2026 16:03:05 +0000
+Description: Kurowa apps for Ubuntu/Debian
+Label: Kurowa
+Origin: Kurowa
+Suite: stable
+MD5Sum:
+ 187ec89ad2c5855d41eb3cb855b88560             1436 main/binary-amd64/Packages
+ 187ec89ad2c5855d41eb3cb855b88560             1436 main/binary-arm64/Packages
+SHA1:
+ b7169094bad7a27027b509a1b3fe47b0991ad4ba             1436 main/binary-amd64/Packages
+ b7169094bad7a27027b509a1b3fe47b0991ad4ba             1436 main/binary-arm64/Packages
+SHA256:
+ e41c1fd4273aa6397f71c4bd4d9b78f4129adcb513d949fe4872db6f35271ded             1436 main/binary-amd64/Packages
+ e41c1fd4273aa6397f71c4bd4d9b78f4129adcb513d949fe4872db6f35271ded             1436 main/binary-arm64/Packages
+SHA512:
+ fb9b3fb214b4645fc600528f7c08854d507f630aea3516c04242462b7c200f176bff71a09e04579d40e5051133f5847fb867bbf4c12d4be8361601351e2b525f             1436 main/binary-amd64/Packages
+ fb9b3fb214b4645fc600528f7c08854d507f630aea3516c04242462b7c200f176bff71a09e04579d40e5051133f5847fb867bbf4c12d4be8361601351e2b525f             1436 main/binary-arm64/Packages
