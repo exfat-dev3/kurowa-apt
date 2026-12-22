@@ -10,7 +10,18 @@ GitHub Pages で公開中: https://exfat-dev3.github.io/kurowa-apt/
 
 どちらも Architecture: all なので amd64 / arm64 両方で使える。
 
-## 使い方
+## 使い方（かんたん）
+
+```sh
+curl -fsSL https://exfat-dev3.github.io/kurowa-apt/setup.sh | sh
+sudo apt install wassantask xfce-ijikurimasu
+```
+
+アプリまで一気に入れる場合は `| sh -s -- --install`。
+setup.sh は署名鍵のフィンガープリントを確認してから登録する。
+中身が気になる場合はブラウザで setup.sh を開いて読んでから実行してね。
+
+## 使い方（手動）
 
 ```sh
 curl -fsSL https://exfat-dev3.github.io/kurowa-apt/kurowa-archive-keyring.asc \

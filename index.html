@@ -18,7 +18,11 @@
   <li><code>wassantask</code> — プロセス監視タスクマネージャー</li>
   <li><code>xfce-ijikurimasu</code> — Xfce 隠し設定ツール</li>
 </ul>
-<h2>使い方</h2>
+<h2>使い方（かんたん）</h2>
+<pre>curl -fsSL https://exfat-dev3.github.io/kurowa-apt/setup.sh | sh
+sudo apt install wassantask xfce-ijikurimasu</pre>
+<p>アプリまで一気に入れる場合は <code>| sh -s -- --install</code>。</p>
+<h2>使い方（手動）</h2>
 <pre>curl -fsSL https://exfat-dev3.github.io/kurowa-apt/kurowa-archive-keyring.asc \
   | sudo gpg --dearmor -o /usr/share/keyrings/kurowa-archive-keyring.gpg
 echo "deb [signed-by=/usr/share/keyrings/kurowa-archive-keyring.gpg] https://exfat-dev3.github.io/kurowa-apt stable main" \
