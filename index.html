@@ -21,7 +21,7 @@
 <h2>使い方（かんたん）</h2>
 <pre>curl -fsSL https://exfat-dev3.github.io/kurowa-apt/setup.sh | sh
 sudo apt install wassantask xfce-ijikurimasu</pre>
-<p>アプリまで一気に入れる場合は <code>| sh -s -- --install</code>。</p>
+<p>デスクトップ環境では zenity の対話型インストーラーが開いて、入れるアプリを選べます。GUI が無い環境では自動で CLI モードになります。</p>
 <h2>使い方（手動）</h2>
 <pre>curl -fsSL https://exfat-dev3.github.io/kurowa-apt/kurowa-archive-keyring.asc \
   | sudo gpg --dearmor -o /usr/share/keyrings/kurowa-archive-keyring.gpg

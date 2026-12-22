@@ -17,8 +17,13 @@ curl -fsSL https://exfat-dev3.github.io/kurowa-apt/setup.sh | sh
 sudo apt install wassantask xfce-ijikurimasu
 ```
 
-アプリまで一気に入れる場合は `| sh -s -- --install`。
+デスクトップ環境（zenity あり）では対話型インストーラーが開いて、
+入れるアプリをチェックリストで選べる。GUI が無い環境では自動で
+CLI モードになる（`--no-gui` で強制 CLI、`--gui` で強制 GUI）。
+アプリまで一気に入れる CLI は `| sh -s -- --install`。
 setup.sh は署名鍵のフィンガープリントを確認してから登録する。
+公開しているのは公開鍵（kurowa-archive-keyring.asc）だけで、
+秘密鍵は公開していない。
 中身が気になる場合はブラウザで setup.sh を開いて読んでから実行してね。
 
 ## 使い方（手動）
